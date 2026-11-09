@@ -56,3 +56,5 @@ a:focus-visible{outline:3px solid #429db2;outline-offset:5px}
 /* Mobile service priorities and updated team portrait. */
 #rec1474351981 .t544__blockimg{background-position:center center!important}
 @media(max-width:960px){#rec756997152 .t841__container{display:flex!important;flex-direction:column}#rec756997152 .t841__col{width:100%;margin-left:0;margin-right:0;padding-left:20px;padding-right:20px;box-sizing:border-box}#rec756997152 [data-mobile-priority="1"]{order:1}#rec756997152 [data-mobile-priority="2"]{order:2}#rec756997152 [data-mobile-priority="3"]{order:3}#rec756997152 [data-mobile-priority="4"]{order:4}#rec756997152 [data-mobile-priority="5"]{order:5}#rec756997152 [data-mobile-priority="6"]{order:6}#rec756997152 [data-mobile-priority="7"]{order:7}#rec756997152 [data-mobile-priority="8"]{order:8}}
+
+#rec756997152 .t-card__col:hover{border-color:var(--legal-line);box-shadow:none}
